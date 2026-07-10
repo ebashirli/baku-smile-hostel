@@ -6,7 +6,8 @@ export default function Contact() {
     <section id="contact" className="contact-bg">
       <div className="section-label">Əlaqə</div>
       <h2 className="section-title">Bizi tapın</h2>
-      <div className="contact-grid">
+      <div className="flex flex-col md:flex-row gap-8">
+        {/* contact-grid */}
         <div>
           <div className="contact-item">
             <div className="ci-icon">📍</div>
@@ -48,6 +49,7 @@ export default function Contact() {
             />
           </div>
         </div>
+
         <div>
           <ReservationForm />
         </div>

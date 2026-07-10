@@ -54,7 +54,13 @@ export default function ReservationForm() {
         <div className="form-row">
           <div className="fg">
             <label htmlFor="name">Ad Soyad</label>
-            <input id="name" name="name" type="text" placeholder="Adınız" required />
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Adınız"
+              required
+            />
           </div>
           <div className="fg">
             <label htmlFor="phone">Telefon / WhatsApp</label>
@@ -69,13 +75,17 @@ export default function ReservationForm() {
         </div>
         <div className="fg">
           <label htmlFor="roomType">Otaq növü</label>
-          <select id="roomType" name="roomType" defaultValue={reservationRoomOptions[0]}>
+          <select
+            id="roomType"
+            name="roomType"
+            defaultValue={reservationRoomOptions[0]}
+          >
             {reservationRoomOptions.map((option) => (
               <option key={option}>{option}</option>
             ))}
           </select>
         </div>
-        <div className="form-row">
+        <div className="flex flex-col md:flex-row gap-4">
           <div className="fg">
             <label htmlFor="checkIn">Gəliş</label>
             <input id="checkIn" name="checkIn" type="date" />
@@ -87,9 +97,17 @@ export default function ReservationForm() {
         </div>
         <div className="fg">
           <label htmlFor="notes">Qeyd</label>
-          <textarea id="notes" name="notes" placeholder="Əlavə qeydləriniz..." />
+          <textarea
+            id="notes"
+            name="notes"
+            placeholder="Əlavə qeydləriniz..."
+          />
         </div>
-        <button className="form-submit" type="submit" disabled={status === "submitting"}>
+        <button
+          className="form-submit"
+          type="submit"
+          disabled={status === "submitting"}
+        >
           {status === "submitting" ? "Göndərilir..." : "Rezervasiya et →"}
         </button>
         {status === "success" && (
@@ -97,7 +115,9 @@ export default function ReservationForm() {
             Sorğunuz göndərildi! Tezliklə sizinlə əlaqə saxlayacağıq.
           </div>
         )}
-        {status === "error" && <div className="form-status error">{errorMessage}</div>}
+        {status === "error" && (
+          <div className="form-status error">{errorMessage}</div>
+        )}
       </form>
     </div>
   );

@@ -3,7 +3,7 @@ import Carousel from "./Carousel";
 
 export default function Hero() {
   return (
-    <div className="hero">
+    <div className=" grid!">
       <div className="hero-text">
         <div className="badge">Bakı · Azərbaycan</div>
         <h1 className="hero-title">

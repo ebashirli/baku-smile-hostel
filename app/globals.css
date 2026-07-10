@@ -1,3 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #2b2d7a;
+  --color-yellow: #f5c800;
+  --color-yellow-light: #fff8d6;
+  --color-yellow-mid: #fde96b;
+  --color-navy-light: #eeeef9;
+  --color-navy-mid: #5457b6;
+  --color-border: #e8e8e4;
+  --color-muted: #6b6b80;
+  --font-sans: var(--font-dm-sans), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;

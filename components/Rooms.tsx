@@ -10,11 +10,17 @@ export default function Rooms() {
         Bütün otaqlar təmiz, rahat və WiFi ilə təchiz olunmuşdur. Hamam və
         tualet koridorda, ümumidir.
       </p>
-      <div className="rooms-grid">
+      <div className="flex flex-col md:flex-row gap-8 mt-12">
+        {/* rooms-grid */}
         {rooms.map((room) => (
           <div className="room-card" key={room.id}>
             <div className="room-thumb">
-              <Image src={room.image} alt={room.name} fill sizes="(max-width: 900px) 100vw, 33vw" />
+              <Image
+                src={room.image}
+                alt={room.name}
+                fill
+                sizes="(max-width: 900px) 100vw, 33vw"
+              />
             </div>
             <div className="room-info">
               <div className="room-name">{room.name}</div>
