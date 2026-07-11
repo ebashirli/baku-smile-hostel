@@ -26,33 +26,35 @@ export default function Nav() {
 
   return (
     <nav>
-      <Logo />
+      <div className="flex w-full items-center justify-between 2xl:mx-auto 2xl:max-w-[1600px]">
+        <Logo />
 
-      <div className="nav-links hidden md:flex">
-        {links.map((link) => (
-          <Link key={link.href} href={link.href}>
-            {link.label}
-          </Link>
-        ))}
+        <div className="nav-links hidden md:flex lg:gap-9">
+          {links.map((link) => (
+            <Link key={link.href} href={link.href}>
+              {link.label}
+            </Link>
+          ))}
+        </div>
+        <Link className="nav-book hidden md:inline-flex" href="#reservation">
+          Rezervasiya Et
+        </Link>
+
+        <button
+          type="button"
+          className="md:hidden text-2xl leading-none text-navy cursor-pointer hover:scale-3d"
+          aria-label="Menyunu aç"
+          id="mobile-nav-toggle"
+          aria-expanded={open}
+          aria-controls="mobile-nav-sidebar"
+          onClick={() => {
+            console.log("Opening sidebar");
+            setOpen(true);
+          }}
+        >
+          ☰
+        </button>
       </div>
-      <Link className="nav-book hidden md:inline-flex" href="#reservation">
-        Rezervasiya Et
-      </Link>
-
-      <button
-        type="button"
-        className="md:hidden text-2xl leading-none text-navy cursor-pointer hover:scale-3d"
-        aria-label="Menyunu aç"
-        id="mobile-nav-toggle"
-        aria-expanded={open}
-        aria-controls="mobile-nav-sidebar"
-        onClick={() => {
-          console.log("Opening sidebar");
-          setOpen(true);
-        }}
-      >
-        ☰
-      </button>
 
       <Sidebar open={open} onClose={() => setOpen(false)} />
     </nav>

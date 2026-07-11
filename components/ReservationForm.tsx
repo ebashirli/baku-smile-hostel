@@ -51,28 +51,28 @@ export default function ReservationForm() {
     <div className="form-card" id="reservation">
       <h3>Rezervasiya üçün yazın</h3>
       <form onSubmit={handleSubmit}>
-        <div className="form-row">
-          <div className="fg">
-            <label htmlFor="name">Ad Soyad</label>
-            <input
-              id="name"
-              name="name"
-              type="text"
-              placeholder="Adınız"
-              required
-            />
-          </div>
-          <div className="fg">
-            <label htmlFor="phone">Telefon / WhatsApp</label>
-            <input
-              id="phone"
-              name="phone"
-              type="tel"
-              placeholder="+994 XX XXX XX XX"
-              required
-            />
-          </div>
+        {/* <div className="form-row"> */}
+        <div className="fg">
+          <label htmlFor="name">Ad Soyad</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Adınız"
+            required
+          />
         </div>
+        <div className="fg">
+          <label htmlFor="phone">Telefon / WhatsApp</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            placeholder="+994 XX XXX XX XX"
+            required
+          />
+        </div>
+        {/* </div> */}
         <div className="fg">
           <label htmlFor="roomType">Otaq növü</label>
           <select

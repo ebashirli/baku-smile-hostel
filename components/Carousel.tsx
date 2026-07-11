@@ -19,7 +19,10 @@ export default function Carousel() {
   const move = (dir: number) => setCurrent((c) => (c + dir + total) % total);
 
   return (
-    <div className="carousel" id="heroCarousel">
+    <div
+      className="carousel md:h-[480px] lg:h-[540px]"
+      id="heroCarousel"
+    >
       <div
         className="carousel-track"
         style={{ transform: `translateX(-${current * 100}%)` }}
@@ -30,7 +33,7 @@ export default function Carousel() {
               src={slide.image}
               alt={slide.label}
               fill
-              sizes="500px"
+              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 420px, (max-width: 1279px) 500px, 560px"
               priority={i === 0}
             />
             <div className="slide-label">{slide.label}</div>

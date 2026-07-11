@@ -3,15 +3,14 @@ import { rooms } from "@/lib/data";
 
 export default function Rooms() {
   return (
-    <section id="rooms">
+    <section id="rooms" className="2xl:mx-auto 2xl:max-w-[1600px]">
       <div className="section-label">Otaqlar</div>
       <h2 className="section-title">Qalma variantları</h2>
       <p className="section-sub">
         Bütün otaqlar təmiz, rahat və WiFi ilə təchiz olunmuşdur. Hamam və
         tualet koridorda, ümumidir.
       </p>
-      <div className="flex flex-col md:flex-row gap-8 mt-12">
-        {/* rooms-grid */}
+      <div className="grid grid-cols-1 gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3 xl:gap-10">
         {rooms.map((room) => (
           <div className="room-card" key={room.id}>
             <div className="room-thumb">
@@ -19,7 +18,7 @@ export default function Rooms() {
                 src={room.image}
                 alt={room.name}
                 fill
-                sizes="(max-width: 900px) 100vw, 33vw"
+                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
               />
             </div>
             <div className="room-info">
