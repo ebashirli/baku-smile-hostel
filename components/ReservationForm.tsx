@@ -48,7 +48,7 @@ export default function ReservationForm() {
   }
 
   return (
-    <div className="form-card">
+    <div className="form-card" id="reservation">
       <h3>Rezervasiya üçün yazın</h3>
       <form onSubmit={handleSubmit}>
         <div className="form-row">
