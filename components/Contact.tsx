@@ -7,12 +7,12 @@ export default function Contact() {
       <div className="2xl:mx-auto 2xl:max-w-[1600px]">
         <div className="section-label">Əlaqə</div>
         <h2 className="section-title">Bizi tapın</h2>
-        <div className="grid grid-cols-1 items-start gap-8 md:grid-cols-2 lg:gap-12 content-center w-fit mx-auto">
-          <div className="flex flex-col gap-6 md:h-full">
+        <div className="flex flex-col gap-6 md:flex-row md:gap-12 justify-center">
+          <div className="flex flex-col gap-6 items-stretch">
             <div className="grid md:grid-cols-2">
               <div className="contact-item">
                 <div className="ci-icon">📍</div>
-                <div>
+                <div className="m:max-w-1/2">
                   <div className="ci-label">Ünvan</div>
                   <div className="ci-val">{contact.address}</div>
                 </div>
